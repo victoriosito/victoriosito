@@ -3,29 +3,29 @@
 </p>
 
 <p align="center">
+  <a href="https://calendar.app.google/awmK1u8jsr8XEySW9">
+    <img src="https://img.shields.io/badge/Book_15--min_Intro-Google_Calendar-10b981?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book 15-min Intro" />
+  </a>
   <a href="https://victoriosito.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio_Website-victoriosito.github.io-111317?style=for-the-badge&logo=vercel&logoColor=white" alt="Personal Landing Page" />
+    <img src="https://img.shields.io/badge/Portfolio-victoriosito.github.io-111317?style=for-the-badge&logo=vercel&logoColor=white" alt="Personal Landing Page" />
   </a>
   <a href="https://www.linkedin.com/in/victor-arellano-guzman/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:victorfer2000@gmail.com">
-    <img src="https://img.shields.io/badge/Email-victorfer2000%40gmail.com-10b981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://victoriosito.github.io/retail-banking-sales-bi/">
-    <img src="https://img.shields.io/badge/Live_Demo-Retail_Banking_BI_Dashboard-0ea5e9?style=for-the-badge&logo=powerbi&logoColor=white" alt="Live BI Dashboard" />
+    <img src="https://img.shields.io/badge/Email-victorfer2000%40gmail.com-475569?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 ---
 
-## Where Consultative B2B Sales Meets Systems & Data Engineering
+## Commercial Enough to Close the Account. Technical Enough to Skip the Fluff.
 
-I bridge **commercial execution** with **hands-on technical fluency** — turning complex data, AI, and analytics into clear value propositions that accelerate revenue and close deals.
+**B2B Sales & Business Development · Co-Founder & Commercial Lead @ Nodex (NEO4DEV SRL) · MSc Data & Business Analytics (Rennes School of Business, France)**
 
-- **Commercial Impact:** Built retail banking KPI dashboards & SQL Server pipelines supporting **+450 commercial users**, cutting reporting cycle time by **50%**.
-- **Consultative Tech Edge:** Systems Engineer (`UPSA`) + MSc in Data & Business Analytics (`Rennes School of Business, France`) — fluent in AI, SQL, BI, automation, and B2B discovery.
-- **Global & Multilingual:** Spanish (Native) · English (Fluent) · German (Proficient) · Portuguese (Intermediate) · French (Basic).
+- **Commercial Impact at BCP:** Enabled **+450 retail banking collaborators** with live KPI dashboards and optimized SQL Server pipelines, cutting reporting cycle time by **50%**.
+- **B2B Execution @ Nodex:** Leading commercial strategy, outbound/inbound discovery, **MEDDPICC** qualification, proposals, and closing for AI, automation, and custom software engagements.
+- **Time Zone & Languages:** Santa Cruz, Bolivia (`UTC-4` — full overlap with US East/Central & LATAM) · Spanish (Native) · English (Fluent) · German (Proficient) · French (Basic).
 
 ---
 
@@ -56,6 +56,6 @@ I bridge **commercial execution** with **hands-on technical fluency** — turnin
 
 ## Core Skills
 
-- **Sales & Business Development:** B2B Consultative Sales · Client Discovery · Value Propositions · Commercial Analytics · KPIs · Pipeline & Retention · Stakeholder Negotiation
+- **B2B Sales & Growth:** MEDDPICC Qualification · Outbound & Inbound Discovery · Multi-Threading (Tech & Finance) · ROI & Business Case Modeling · Pipeline Hygiene & Forecasting · Stakeholder Negotiation & Expansion
 - **BI & Data Analytics:** Power BI (DAX / Star Schema) · SQL Server (T-SQL) · BigQuery · Tableau · Python (`pandas`, `scikit-learn`) · R · Excel
 - **AI & Product Engineering:** TypeScript · Next.js 15 · Node.js · Gemini API Function Calling & Vision · Supabase PostgreSQL (RLS) · Docker · Git
