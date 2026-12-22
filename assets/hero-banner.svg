@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Victor Arellano — B2B Tech Sales & Commercial BI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b2538"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="5" fill="url(#line)"/>
+  <rect x="0" y="275" width="1200" height="5" fill="url(#line)"/>
+  <!-- Subtle right-side data grid motif -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.65">
+    <line x1="880" y1="40" x2="1150" y2="40"/><line x1="880" y1="90" x2="1150" y2="90"/>
+    <line x1="880" y1="140" x2="1150" y2="140"/><line x1="880" y1="190" x2="1150" y2="190"/>
+    <line x1="880" y1="240" x2="1150" y2="240"/>
+  </g>
+  <g opacity="0.88">
+    <rect x="900" y="168" width="26" height="72" rx="4" fill="#0ea5e9" opacity="0.45"/>
+    <rect x="942" y="138" width="26" height="102" rx="4" fill="#0ea5e9" opacity="0.65"/>
+    <rect x="984" y="112" width="26" height="128" rx="4" fill="#10b981" opacity="0.72"/>
+    <rect x="1026" y="88" width="26" height="152" rx="4" fill="#10b981" opacity="0.88"/>
+    <rect x="1068" y="60" width="26" height="180" rx="4" fill="#34d399"/>
+    <path d="M913 156 L955 126 L997 100 L1039 76 L1081 48" stroke="#38bdf8" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="1081" cy="48" r="5" fill="#f8fafc"/>
+  </g>
+  <!-- Typography -->
+  <text x="58" y="86" fill="#34d399" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2.2">PORTFOLIO · COMMERCIAL TECHNOLOGY &amp; DATA</text>
+  <text x="58" y="142" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="46" font-weight="800" letter-spacing="0.5">VICTOR ARELLANO</text>
+  <text x="58" y="182" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="500">B2B &amp; Consultative Tech Sales  ·  Commercial BI  ·  Systems Engineer</text>
+  <text x="58" y="216" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">MSc Data &amp; Business Analytics (Rennes SB, France)  ·  Google BI Certified  ·  Santa Cruz, Bolivia (Open to Remote)</text>
+  <g transform="translate(58,236)" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">
+    <rect width="128" height="22" rx="11" fill="#10b981" fill-opacity="0.18" stroke="#10b981"/>
+    <text x="64" y="15" text-anchor="middle" fill="#34d399">OPEN TO REMOTE</text>
+    <rect x="138" width="160" height="22" rx="11" fill="#0ea5e9" fill-opacity="0.18" stroke="#38bdf8"/>
+    <text x="218" y="15" text-anchor="middle" fill="#7dd3fc">SALES OPS &amp; REVOPS</text>
+    <rect x="308" width="136" height="22" rx="11" fill="#6366f1" fill-opacity="0.2" stroke="#818cf8"/>
+    <text x="376" y="15" text-anchor="middle" fill="#c7d2fe">SQL · BI · AI APPS</text>
+  </g>
+</svg>
