@@ -3,6 +3,9 @@
 </p>
 
 <p align="center">
+  <a href="https://victoriosito.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio_Website-victoriosito.github.io-111317?style=for-the-badge&logo=vercel&logoColor=white" alt="Personal Landing Page" />
+  </a>
   <a href="https://www.linkedin.com/in/victor-arellano-guzman/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
